@@ -1,0 +1,31 @@
+{
+    "theme": {
+        "file": "/ventoy/theme/theme.txt",
+        "display_mode": "GUI",
+        "ventoy_left": "10%",
+        "ventoy_top": "96%",
+        "ventoy_color": "#475569"
+    },
+    "menu_alias": [
+        {
+            "image": "/cachyos-desktop-linux.iso",
+            "alias": "CachyOS Desktop      | Arch-based | KDE Plasma (Wayland)"
+        },
+        {
+            "image": "/debian-live-testing-amd64-kde.iso",
+            "alias": "Debian Live KDE      | Testing    | KDE Plasma (Wayland)"
+        },
+        {
+            "image": "/debian-live-testing-amd64-mate.iso",
+            "alias": "Debian Live MATE     | Testing    | MATE (X11)"
+        },
+        {
+            "image": "/fedora-workstation-live.iso",
+            "alias": "Fedora Workstation   | Live       | GNOME (Wayland)"
+        },
+        {
+            "image": "/linuxmint-cinnamon.iso",
+            "alias": "Linux Mint Cinnamon  | LTS        | Cinnamon (X11)"
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Launch Linux Live Bench
+GenericName=Linux Live Bench
+Comment=Open a terminal and run the non-destructive Linux Live USB hardware benchmark (by in4mat).
+Exec=bash -c 'f="%k"; f="${f#file://}"; if [ -f "$f" ]; then d=$(dirname "$f"); else f=$(find /run/media /media -maxdepth 3 -type f -name start.sh -print -quit); d=$(dirname "$f"); fi; exec bash "$d/start.sh"'
+Icon=utilities-terminal
+Terminal=false
+Categories=Utility;System;
+StartupNotify=true

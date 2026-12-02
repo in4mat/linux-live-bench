@@ -1,0 +1,29 @@
+# Large OS images & test media (keep official links in README, never commit binaries)
+*.iso
+*.img
+*.mov
+*.mp4
+*.mkv
+*.zip
+*.tar.gz
+*.sha256
+*.sig
+SHA512SUMS*
+
+# Keep empty hierarchy placeholders tracked, ignore all local media & private run logs
+media/*
+!media/.gitkeep
+results/*
+!results/.gitkeep
+
+# Private benchmark runs & raw logs anywhere in workspace
+results-*.txt
+results-*.csv
+summary.csv
+*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*~
+*.swp
